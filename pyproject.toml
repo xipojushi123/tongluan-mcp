@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tongluan-mcp"
+version = "0.2.0"
+description = "桐鸾文档 API MCP Server (stdio): PDF 转 Word / 文档翻译 / 译文精修"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["mcp", "pdf", "translation", "docx", "document", "ocr"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "mcp>=1.2,<2",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+tongluan-mcp = "tongluan_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["tongluan_mcp*"]

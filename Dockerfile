@@ -4,7 +4,11 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     PIP_NO_CACHE_DIR=1
 
-RUN pip install --no-cache-dir tongluan-mcp==0.2.0
+WORKDIR /app
+
+COPY pyproject.toml README.md ./
+COPY tongluan_mcp ./tongluan_mcp
+RUN pip install --no-cache-dir .
 
 LABEL io.modelcontextprotocol.server.name="cn.com.ivyivy/tongluan-mcp"
 
