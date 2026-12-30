@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cn.com.ivyivy/tongluan-mcp",
+  "title": "桐鸾文档 MCP",
+  "description": "桐鸾文档：PDF 转 Word、PDF 翻译、Word 翻译与译文 PDF 文本块精修；按成功页数计费，失败不计费。",
+  "version": "0.2.0",
+  "websiteUrl": "https://www.ivyivy.com.cn/openapi.md",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tongluan-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TONGLUAN_API_KEY",
+          "description": "桐鸾 API Key（sk_...）；可在 https://www.ivyivy.com.cn/openapi 自助领取 2 元试用 Key",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "TONGLUAN_API_BASE",
+          "description": "API 根地址",
+          "isRequired": false,
+          "default": "https://www.ivyivy.com.cn"
+        },
+        {
+          "name": "TONGLUAN_ALLOWED_DIRS",
+          "description": "允许读写的本地目录（; 或 , 分隔；* 不限制）；默认当前工作目录 + 下载/文档/桌面",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

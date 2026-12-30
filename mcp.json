@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tongluan": {
+      "command": "tongluan-mcp",
+      "env": {
+        "TONGLUAN_API_KEY": "sk_你的密钥",
+        "TONGLUAN_API_BASE": "https://www.ivyivy.com.cn"
+      }
+    }
+  }
+}
